@@ -1,0 +1,6 @@
+- [Setup for using Virtual Mock Objects](https://github.com/tbquyen/djunit/wiki/vmosetup)
+- [Test methods for using Virtual Mock Objects](https://github.com/tbquyen/djunit/wiki/usevmo)
+  - [Change "Method's Return Value"](https://github.com/tbquyen/djunit/wiki/returnvalue)
+  - [Get "Arguments" and "Called counts"](https://github.com/tbquyen/djunit/wiki/getarguments)
+  - [Check "Method is called", etc.](https://github.com/tbquyen/djunit/wiki/assert)
+  - [Sample of IReturnValueProvider](https://github.com/tbquyen/djunit/wiki/returnvalueprovider)
