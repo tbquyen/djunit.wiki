@@ -1,0 +1,1 @@
+If you want to read the original content, please visit the following website: [djUnit plugin for Eclipse](https://www.dgic.co.jp/djunit/usevmo.html).
